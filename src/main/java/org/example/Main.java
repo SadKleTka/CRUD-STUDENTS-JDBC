@@ -30,8 +30,8 @@ class Student {
 
 class StudentsM {
     String url = "jdbc:postgresql://localhost:5432/Students";
-    String user = "username";
-    String password = "password";
+    String user = "amank";
+    String password = "lolipop332";
 
 
     public boolean addStudent(Student student) {
@@ -233,7 +233,7 @@ class Main {
         while (true) {
             System.out.println("==============================\n" +
                     "\uD83D\uDCCB STUDENT MANAGEMENT SYSTEM\n" +
-                    "==============================");
+                    "=============================");
             System.out.println("[1] Add student➕");
             System.out.println("[2] Find student 🔍");
             System.out.println("[3] List all students 📋");
